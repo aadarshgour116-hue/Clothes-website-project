@@ -1,0 +1,28 @@
+body{
+  margin: 0;
+  padding: 0;
+  background-color: #eee;
+}
+.bg{
+  height: 200px;
+  background-image: url('../img/bg_1.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.main{
+  height: 450px;
+  background-color: #fff;
+  position: relative;
+  margin-top: -50px;
+}
+.main form input[type="text"]{
+  width: 90%;
+  background-color: #eee;
+  height: 45px;
+  border: none;
+  margin-left: 22px;
+}
+.main form label{
+  margin-left: 22px;
+
+}

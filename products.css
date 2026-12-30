@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap');
+*.all-products {
+    padding: 50px;
+    margin-left: 95px;
+    margin-right: 120px;
+    background: #fbf9f9;
+}
+.all-products-box .all-products-title {
+    margin: 60px 0;
+}
+.all-products-box .all-products-title h2{
+    text-align: center;
+    color: lightsalmon;
+}
+.all-products-items {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.all-products-image{
+    margin-top: 74px;
+    margin-right: 150px;
+}
+.popular-products-items .popular-products-item {
+    padding: 20px;
+    margin: 90px 60px;
+    height: 300px;
+}
+.all-products-items .all-products-item .all-products-image img {
+    height: 250px;
+}
+.all-products-items .all-products-item .all-products-body {
+    margin-top: 15px;
+}
+.all-products-items .all-products-item .all-products-body h4{
+    font-weight: 400;
+    margin-bottom: 5px;
+    color: gray;
+}
+.all-products-items .all-products-item .all-products-body .icons i{
+    font-size: 12px;
+    color: orange;
+}
+.all-products-items .all-products-item .all-products-body .price label{
+    font-size: 15px;
+}
+.all-products-items .all-products-item .all-products-body .price label.sale {
+    display: inline-block;
+    margin: 10px;
+    text-decoration: line-through;
+    color: gray;
+}
+.all-products-box .all-products-btn {
+    margin-top: 50px;
+    text-align: center;
+}
+.all-products-box .all-products-btn button {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #dbcfcf;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+    color: black;
+    cursor: pointer;
+    transition: .2s all ease-in;
+    letter-spacing: 1px;
+}
+.all-products-box .all-products-btn button:hover {
+    background: #f8dcdc;
+}
